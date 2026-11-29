@@ -1,0 +1,154 @@
+:root {
+  --paper: #f8f6ef;
+  --grid: #e9e6db;
+  --ink: #1f4a32;        /* deep green text */
+  --ink-dark: #143524;   /* button / shadow green */
+  --accent: #d2603a;     /* burnt orange */
+  --line: #3a3a34;       /* illustration stroke */
+  --soft: #efece2;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 28px 28px;
+  color: var(--ink);
+  font-family: 'Kalam', cursive;
+}
+
+/* ---------- NAV ---------- */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 48px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand .name {
+  font-family: 'Caveat', cursive;
+  font-weight: 700;
+  font-size: 2rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+.brand .tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  color: #555;
+  border: 1px solid #d6d2c4;
+  background: var(--soft);
+  border-radius: 999px;
+  padding: 3px 10px;
+}
+.links { display: flex; align-items: center; gap: 36px; }
+.links a {
+  font-family: 'Kalam', cursive;
+  font-size: 0.95rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+.links a:hover { color: var(--accent); }
+.freelance {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--ink-dark);
+  color: #f8f6ef !important;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+.freelance .dot {
+  width: 9px; height: 9px; border-radius: 50%;
+  background: #3fcf6a;
+  box-shadow: 0 0 0 0 rgba(63,207,106,.6);
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(63,207,106,.6); }
+  70%  { box-shadow: 0 0 0 8px rgba(63,207,106,0); }
+  100% { box-shadow: 0 0 0 0 rgba(63,207,106,0); }
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  max-width: 1100px;
+  margin: 50px auto 0;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  align-items: start;
+  column-gap: 12px;
+}
+.step { text-align: center; }
+.step .art {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.step svg { max-width: 100%; height: 100%; }
+.step p {
+  font-family: 'Caveat', cursive;
+  font-weight: 500;
+  font-size: 1.75rem;
+  line-height: 1.35;
+  margin-top: 40px;
+  color: var(--ink);
+}
+.arrow { height: 200px; display: flex; align-items: center; }
+.arrow svg { width: 56px; }
+
+/* gentle entrance */
+.step, .arrow { opacity: 0; animation: rise .7s ease forwards; }
+.hero > :nth-child(1) { animation-delay: .1s; }
+.hero > :nth-child(2) { animation-delay: .35s; }
+.hero > :nth-child(3) { animation-delay: .5s; }
+.hero > :nth-child(4) { animation-delay: .75s; }
+.hero > :nth-child(5) { animation-delay: .9s; }
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+
+/* ---------- CTA ---------- */
+.cta {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 70px 0 80px;
+}
+.btn {
+  font-family: 'Kalam', cursive;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 16px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 6px 6px 0 var(--ink-dark);
+}
+.btn-primary:hover { transform: translate(2px, 2px); box-shadow: 4px 4px 0 var(--ink-dark); }
+.btn-secondary {
+  background: var(--soft);
+  color: var(--ink);
+  border: 1.5px solid #d6d2c4;
+}
+.btn-secondary:hover { border-color: var(--ink); }
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 860px) {
+  nav { padding: 18px 20px; flex-wrap: wrap; gap: 14px; }
+  .links { gap: 18px; }
+  .hero { grid-template-columns: 1fr; row-gap: 10px; }
+  .arrow { height: auto; justify-content: center; transform: rotate(90deg); }
+  .step p { margin-top: 14px; }
+  .cta { flex-direction: column; align-items: center; }
+}

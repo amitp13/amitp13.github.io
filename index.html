@@ -1,14 +1,168 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Amos | Data Analyst</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amit Phadke · data & pipelines</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Kalam:wght@400;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, I'm Amos.</h1>
-  <p>Site under construction.</p>
-  <script src="script.js"></script>
+
+<nav>
+  <div class="brand">
+    <a href="#" class="name">Amit Phadke</a>
+    <span class="tag">data &amp; pipelines</span>
+  </div>
+  <div class="links">
+    <a href="#about">about</a>
+    <a href="#work">work</a>
+    <a href="#contact">contact</a>
+    <a href="#contact" class="freelance"><span class="dot"></span>Available for freelance</a>
+  </div>
+</nav>
+
+<section class="hero">
+
+  <!-- 1. Lost: tangled trails, no map -->
+  <div class="step">
+    <div class="art">
+      <svg viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="var(--line)" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round">
+        <g transform="rotate(-4 100 100)">
+          <rect x="30" y="15" width="140" height="170" fill="#fbfaf5" stroke-width="1.2"/>
+          <g id="noise"></g>
+          <!-- lumpy half-drawn terrain -->
+          <path d="M52 48 C66 34, 94 42, 90 58 C86 72, 62 70, 58 62 C54 55, 60 50, 66 52"/>
+          <path d="M118 118 C140 104, 160 120, 151 139 C145 153, 120 151, 115 137 C112 129, 120 124, 128 128 C136 133, 132 141, 126 139"/>
+          <!-- wandering trails that dead-end -->
+          <g stroke-dasharray="3 2.5">
+            <path d="M40 165 C62 142, 46 124, 74 112 S 104 132, 96 100 S 70 84, 88 74"/>
+            <path d="M162 28 C140 48, 152 70, 132 76 S 108 62, 114 92"/>
+            <path d="M38 98 C54 92, 60 80, 80 90 S 120 100, 108 128 S 78 148, 98 172"/>
+            <path d="M158 172 C140 156, 164 146, 142 128"/>
+          </g>
+          <!-- dead ends -->
+          <g stroke-width="1.1">
+            <path d="M85 71 L91 77 M91 71 L85 77"/>
+            <path d="M111 89 L117 95 M117 89 L111 95"/>
+            <path d="M139 125 L145 131 M145 125 L139 131"/>
+          </g>
+          <g fill="var(--accent)" stroke="none" font-family="Caveat, cursive" font-weight="700">
+            <text x="120" y="56" font-size="22">?</text>
+            <text x="58" y="142" font-size="18">?</text>
+            <text x="150" y="98" font-size="16">?</text>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <p>Most teams are lost in scattered spreadsheets and broken scripts.</p>
+  </div>
+
+  <div class="arrow">
+    <svg viewBox="0 0 60 20" aria-hidden="true">
+      <path d="M2 11 Q 28 5, 54 10" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M46 4 L55 10 L46 16" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+  <!-- 2. Survey: grid, compass, measured lines -->
+  <div class="step">
+    <div class="art">
+      <svg viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="var(--line)" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round">
+        <g transform="rotate(-1.5 100 100)">
+          <rect x="30" y="15" width="140" height="170" fill="#fbfaf5" stroke-width="1.2"/>
+          <!-- survey grid -->
+          <g stroke-width="0.5" opacity=".35">
+            <path d="M50 15 V185 M70 15 V185 M90 15 V185 M110 15 V185 M130 15 V185 M150 15 V185"/>
+            <path d="M30 35 H170 M30 55 H170 M30 75 H170 M30 95 H170 M30 115 H170 M30 135 H170 M30 155 H170 M30 175 H170"/>
+          </g>
+          <!-- terrain, now traced cleanly -->
+          <path d="M54 52 C66 40, 92 44, 90 60 C88 74, 62 74, 56 64 C52 58, 50 56, 54 52 Z"/>
+          <path d="M116 120 C136 106, 160 118, 152 138 C146 154, 120 152, 114 138 C111 130, 110 124, 116 120 Z"/>
+          <path d="M126 127 C138 120, 148 128, 144 137 C140 145, 126 144, 123 137 C121 132, 122 129, 126 127 Z" opacity=".7"/>
+          <!-- triangulation -->
+          <g stroke-dasharray="3 2.5" opacity=".8">
+            <path d="M58 160 L132 78 L150 166 Z"/>
+          </g>
+          <g fill="#fbfaf5" stroke-width="1">
+            <circle cx="58" cy="160" r="3"/>
+            <circle cx="132" cy="78" r="3"/>
+            <circle cx="150" cy="166" r="3"/>
+          </g>
+          <!-- measured baseline -->
+          <g stroke="var(--accent)" stroke-width="1.4">
+            <path d="M58 160 L150 166"/>
+            <path d="M58 155 L58 165 M150 161 L150 171"/>
+            <path d="M81 158 L81 164 M104 160 L104 166 M127 161 L127 167" stroke-width="1"/>
+          </g>
+          <!-- compass -->
+          <g transform="translate(146 42)">
+            <circle r="13" fill="#fbfaf5"/>
+            <circle r="9.5" stroke-width="0.5" opacity=".6"/>
+            <path d="M0 -13 V13 M-13 0 H13" stroke-width="0.5" opacity=".6"/>
+            <polygon points="0,-11 3,0 0,2 -3,0" fill="var(--accent)" stroke="none"/>
+            <polygon points="0,11 3,0 0,-2 -3,0" fill="var(--line)" stroke="none"/>
+            <text x="-3.2" y="-16" font-size="9" font-family="Caveat, cursive" font-weight="700" fill="var(--line)" stroke="none">N</text>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <p>I clean the raw sources, build reliable pipelines, and give the data structure.</p>
+  </div>
+
+  <div class="arrow">
+    <svg viewBox="0 0 60 20" aria-hidden="true">
+      <path d="M2 11 Q 28 5, 54 10" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M46 4 L55 10 L46 16" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+  <!-- 3. Map: one clear route to the flag -->
+  <div class="step">
+    <div class="art">
+      <svg viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="var(--line)" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="30" y="15" width="140" height="170" fill="#fbfaf5" stroke-width="1.2"/>
+        <rect x="35" y="20" width="130" height="160" stroke-width="0.5" opacity=".5"/>
+        <!-- hill contours -->
+        <g opacity=".75">
+          <path d="M104 132 C112 106, 150 100, 156 122 C162 144, 130 156, 112 150 C102 146, 101 140, 104 132 Z"/>
+          <path d="M114 132 C119 116, 144 112, 147 126 C150 140, 128 146, 118 142 C112 140, 112 136, 114 132 Z"/>
+          <path d="M124 130 C127 123, 138 121, 139 128 C140 135, 130 137, 126 135 C123 134, 123 132, 124 130 Z"/>
+        </g>
+        <!-- river -->
+        <path d="M35 72 C58 82, 74 60, 98 70 S 140 92, 165 80" stroke-width="1"/>
+        <path d="M35 77 C58 87, 74 65, 98 75 S 140 97, 165 85" stroke-width="0.6" opacity=".6"/>
+        <!-- bridge -->
+        <path d="M82 62 L84 82 M88 61 L90 81" stroke-width="1"/>
+        <!-- the route -->
+        <path d="M52 162 C66 144, 58 124, 74 110 S 90 92, 86 72 S 104 52, 136 46" stroke="var(--accent)" stroke-width="1.8" stroke-dasharray="5 3.5"/>
+        <!-- start -->
+        <circle cx="52" cy="162" r="4.5" fill="#fbfaf5" stroke="var(--accent)" stroke-width="1.4"/>
+        <circle cx="52" cy="162" r="1.5" fill="var(--accent)" stroke="none"/>
+        <!-- flag -->
+        <path d="M137 47 L137 24" stroke-width="1.3"/>
+        <polygon points="137,24 155,30 137,37" fill="var(--accent)" stroke="var(--accent)" stroke-width="1"/>
+        <!-- north arrow -->
+        <g transform="translate(150 160)">
+          <polygon points="0,-10 4,4 0,1 -4,4" fill="var(--line)" stroke="none"/>
+          <text x="-3" y="13" font-size="9" font-family="Caveat, cursive" font-weight="700" fill="var(--line)" stroke="none">N</text>
+        </g>
+        <!-- scale bar -->
+        <path d="M44 174 H84 M44 171 V177 M64 172 V176 M84 171 V177" stroke-width="0.8"/>
+        <path d="M44 174 H64" stroke-width="2.2"/>
+      </svg>
+    </div>
+    <p>So your team can see where you stand and decide where to go next.</p>
+  </div>
+</section>
+
+<div class="cta">
+  <a href="#work" class="btn btn-primary">See Selected Work</a>
+  <a href="#contact" class="btn btn-secondary">Start a Conversation</a>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
