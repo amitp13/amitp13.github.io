@@ -37,15 +37,7 @@ nav {
   color: var(--ink);
   text-decoration: none;
 }
-.brand .tag {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.85rem;
-  color: #555;
-  border: 1px solid #d6d2c4;
-  background: var(--soft);
-  border-radius: 999px;
-  padding: 3px 10px;
-}
+
 .links { display: flex; align-items: center; gap: 36px; }
 .links a {
   font-family: 'Kalam', cursive;
@@ -54,27 +46,7 @@ nav {
   text-decoration: none;
 }
 .links a:hover { color: var(--accent); }
-.freelance {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  background: var(--ink-dark);
-  color: #f8f6ef !important;
-  padding: 12px 22px;
-  border-radius: 999px;
-  font-weight: 700;
-}
-.freelance .dot {
-  width: 9px; height: 9px; border-radius: 50%;
-  background: #3fcf6a;
-  box-shadow: 0 0 0 0 rgba(63,207,106,.6);
-  animation: pulse 2s infinite;
-}
-@keyframes pulse {
-  0%   { box-shadow: 0 0 0 0 rgba(63,207,106,.6); }
-  70%  { box-shadow: 0 0 0 8px rgba(63,207,106,0); }
-  100% { box-shadow: 0 0 0 0 rgba(63,207,106,0); }
-}
+
 
 /* ---------- HERO ---------- */
 .hero {
