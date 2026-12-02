@@ -51,7 +51,7 @@ nav {
 /* ---------- HERO ---------- */
 .hero {
   max-width: 1100px;
-  margin: 50px auto 0;
+  margin: 24px auto 0;
   padding: 0 32px;
   display: grid;
   grid-template-columns: 1fr auto 1fr auto 1fr;
@@ -60,7 +60,7 @@ nav {
 }
 .step { text-align: center; }
 .step .art {
-  height: 200px;
+  height: 180px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -71,10 +71,10 @@ nav {
   font-weight: 500;
   font-size: 1.75rem;
   line-height: 1.35;
-  margin-top: 40px;
+  margin-top: 20px;
   color: var(--ink);
 }
-.arrow { height: 200px; display: flex; align-items: center; }
+.arrow { height: 180px; display: flex; align-items: center; }
 .arrow svg { width: 56px; }
 
 /* gentle entrance */
@@ -91,7 +91,7 @@ nav {
   display: flex;
   justify-content: center;
   gap: 16px;
-  margin: 70px 0 80px;
+  margin: 36px 0 90px;
 }
 .btn {
   font-family: 'Kalam', cursive;
@@ -163,7 +163,7 @@ nav {
   html { font-size: 18px; }
   nav { max-width: 1500px; }
   .hero { max-width: 1400px; column-gap: 24px; }
-  .step .art, .arrow { height: 270px; }
+  .step .art, .arrow { height: 230px; }
   .about { max-width: 1400px; }
   .about-grid { grid-template-columns: 320px 1fr; gap: 80px; }
 }
@@ -171,7 +171,7 @@ nav {
   html { font-size: 20px; }
   nav { max-width: 1900px; }
   .hero { max-width: 1800px; }
-  .step .art, .arrow { height: 340px; }
+  .step .art, .arrow { height: 290px; }
   .about { max-width: 1800px; }
   .about-grid { grid-template-columns: 380px 1fr; }
 }
