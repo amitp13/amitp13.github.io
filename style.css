@@ -124,3 +124,36 @@ nav {
   .step p { margin-top: 14px; }
   .cta { flex-direction: column; align-items: center; }
 }
+
+/* ---------- ABOUT ---------- */
+.about { max-width: 1100px; margin: 20px auto 120px; padding: 0 32px; }
+.section-title {
+  font-family: 'Caveat', cursive; font-weight: 700; font-size: 3rem;
+  color: var(--ink); text-align: center; margin-bottom: 40px;
+}
+.section-title::after {
+  content: ""; display: block; width: 120px; height: 10px; margin: 2px auto 0;
+  background: rgba(210,96,58,.28); border-radius: 6px; transform: rotate(-1deg);
+}
+.about-grid { display: grid; grid-template-columns: 280px 1fr; gap: 60px; align-items: start; }
+.polaroid {
+  position: relative; margin: 0;
+  background: #fff; padding: 12px 12px 50px;
+  transform: rotate(-3deg);
+  box-shadow: 0 6px 18px rgba(0,0,0,.10);
+}
+.polaroid::before {
+  content: ""; position: absolute; top: -12px; left: 50%;
+  width: 90px; height: 26px; transform: translateX(-50%) rotate(2deg);
+  background: rgba(210,96,58,.35);
+}
+.polaroid img { width: 100%; display: block; }
+.polaroid figcaption {
+  position: absolute; left: 0; right: 0; bottom: 12px; text-align: center;
+  font-family: 'Caveat', cursive; font-size: 1.5rem; color: var(--ink);
+}
+@media (max-width: 860px) {
+  .about { padding: 0 20px; }
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  .polaroid { width: 240px; margin: 0 auto; }
+}
