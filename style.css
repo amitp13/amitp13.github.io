@@ -157,3 +157,21 @@ nav {
   .about-grid { grid-template-columns: 1fr; gap: 40px; }
   .polaroid { width: 240px; margin: 0 auto; }
 }
+
+/* ---------- LARGE SCREENS: use more of the width ---------- */
+@media (min-width: 1500px) {
+  html { font-size: 18px; }
+  nav { max-width: 1500px; }
+  .hero { max-width: 1400px; column-gap: 24px; }
+  .step .art, .arrow { height: 270px; }
+  .about { max-width: 1400px; }
+  .about-grid { grid-template-columns: 400px 1fr; gap: 80px; }
+}
+@media (min-width: 2200px) {
+  html { font-size: 20px; }
+  nav { max-width: 1900px; }
+  .hero { max-width: 1800px; }
+  .step .art, .arrow { height: 340px; }
+  .about { max-width: 1800px; }
+  .about-grid { grid-template-columns: 480px 1fr; }
+}
