@@ -175,3 +175,17 @@ nav {
   .about { max-width: 1800px; }
   .about-grid { grid-template-columns: 380px 1fr; }
 }
+
+/* ---------- STICKY NAV ---------- */
+html { scroll-behavior: smooth; }
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(248, 246, 239, .92);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: box-shadow .2s ease;
+}
+.site-header.scrolled { box-shadow: 0 1px 0 #d6d2c4, 0 6px 14px rgba(0,0,0,.04); }
+.site-header nav { padding-top: 14px; padding-bottom: 14px; }
+section[id] { scroll-margin-top: 90px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

@@ -7,10 +7,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Kalam:wght@400;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 
+<header class="site-header">
 <nav>
   <div class="brand">
     <a href="#" class="name">Amit Phadke</a>
@@ -21,6 +22,7 @@
     <a href="#contact">contact</a>
   </div>
 </nav>
+</header>
 
 <section class="hero">
 
@@ -81,5 +83,12 @@
   </div>
 </section>
 
+<script>
+  // add a soft divider under the nav once the page is scrolled
+  const header = document.querySelector('.site-header');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 10);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+</script>
 </body>
 </html>
