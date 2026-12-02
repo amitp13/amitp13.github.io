@@ -135,7 +135,7 @@ nav {
   content: ""; display: block; width: 120px; height: 10px; margin: 2px auto 0;
   background: rgba(210,96,58,.28); border-radius: 6px; transform: rotate(-1deg);
 }
-.about-grid { display: grid; grid-template-columns: 340px 1fr; gap: 64px; align-items: start; }
+.about-grid { display: grid; grid-template-columns: 290px 1fr; gap: 64px; align-items: start; }
 .polaroid {
   position: relative; margin: 0;
   background: #fff; padding: 12px 12px 50px;
@@ -165,7 +165,7 @@ nav {
   .hero { max-width: 1400px; column-gap: 24px; }
   .step .art, .arrow { height: 270px; }
   .about { max-width: 1400px; }
-  .about-grid { grid-template-columns: 400px 1fr; gap: 80px; }
+  .about-grid { grid-template-columns: 320px 1fr; gap: 80px; }
 }
 @media (min-width: 2200px) {
   html { font-size: 20px; }
@@ -173,5 +173,5 @@ nav {
   .hero { max-width: 1800px; }
   .step .art, .arrow { height: 340px; }
   .about { max-width: 1800px; }
-  .about-grid { grid-template-columns: 480px 1fr; }
+  .about-grid { grid-template-columns: 380px 1fr; }
 }
