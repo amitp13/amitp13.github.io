@@ -12,8 +12,9 @@
 /* ---------- FLUID SCALE ----------
    Everything below is sized in rem, so the whole notebook grows with the
    screen instead of leaving empty margins on wide monitors.
-   ~16px on laptops, ~20px at 1920, ~25px at 2560, capped at 28px. */
-html { font-size: clamp(16px, 0.75vw + 6px, 28px); }
+   ~16px on laptops, ~19px at 1920, ~22px at 2560, capped at 24px.
+   Side margins are 5vw, so content always runs close to the edges. */
+html { font-size: clamp(16px, 0.5vw + 9.5px, 24px); }
 
 body {
   min-height: 100vh;
@@ -31,8 +32,7 @@ nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 1.375rem 3rem;
-  max-width: 75rem;
+  padding: 1.375rem 5vw;
   margin: 0 auto;
 }
 .brand { display: flex; align-items: center; gap: 0.75rem; }
@@ -56,9 +56,8 @@ nav {
 
 /* ---------- HERO ---------- */
 .hero {
-  max-width: 68.75rem;
   margin: 1.5rem auto 0;
-  padding: 0 2rem;
+  padding: 0 5vw;
   display: grid;
   grid-template-columns: 1fr auto 1fr auto 1fr;
   align-items: start;
@@ -132,7 +131,7 @@ nav {
 }
 
 /* ---------- ABOUT ---------- */
-.about { max-width: 75rem; margin: 1.25rem auto 7.5rem; padding: 0 3rem; }
+.about { margin: 1.25rem auto 7.5rem; padding: 0 5vw; }
 .section-title {
   font-family: 'Caveat', cursive; font-weight: 700; font-size: 3rem;
   color: var(--ink); text-align: center; margin-bottom: 2.5rem;
