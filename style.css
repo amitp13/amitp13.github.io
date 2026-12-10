@@ -125,7 +125,8 @@ nav {
   nav { padding: 1.125rem 1.25rem; flex-wrap: wrap; gap: 0.875rem; }
   .links { gap: 1.125rem; }
   .hero { grid-template-columns: 1fr; row-gap: 0.625rem; }
-  .arrow { height: auto; justify-content: center; transform: rotate(90deg); }
+  .arrow { height: 4.5rem; justify-content: center; }
+  .arrow svg { transform: rotate(90deg); }
   .step p { margin-top: 0.875rem; }
   .cta { flex-direction: column; align-items: center; }
 }
